@@ -424,6 +424,17 @@
       "barang_dipakai": 0,
       "batas_menipis": 5,
       "lokasi_barang": "Ruang Staf"
+    },
+    {
+      "id": 33,
+      "nama_barang": "Hansaplast",
+      "satuan": "Pcs",
+      "kategori": "Obat Obatan",
+      "jumlah_awal": 0,
+      "barang_masuk": 50,
+      "barang_dipakai": 0,
+      "batas_menipis": 5,
+      "lokasi_barang": "Ruang Staf"
     }
   ],
   "consumable_logs": [
