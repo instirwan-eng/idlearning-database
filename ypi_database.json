@@ -380,6 +380,17 @@
       "batas_menipis": 5,
       "lokasi_barang": "RUANG STAF",
       "updated_at": "2026-11-26T20:54:12.500Z"
+    },
+    {
+      "id": 29,
+      "nama_barang": "Minyak Kayu Putih",
+      "satuan": "Pcs",
+      "kategori": "Obat Obatan",
+      "jumlah_awal": 0,
+      "barang_masuk": 5,
+      "barang_dipakai": 0,
+      "batas_menipis": 5,
+      "lokasi_barang": "Ruang Staf"
     }
   ],
   "consumable_logs": [
