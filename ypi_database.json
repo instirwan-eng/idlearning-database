@@ -413,6 +413,17 @@
       "barang_dipakai": 0,
       "batas_menipis": 5,
       "lokasi_barang": "Ruang Staf"
+    },
+    {
+      "id": 32,
+      "nama_barang": "Kapas",
+      "satuan": "Pcs",
+      "kategori": "Obat Obatan",
+      "jumlah_awal": 0,
+      "barang_masuk": 6,
+      "barang_dipakai": 0,
+      "batas_menipis": 5,
+      "lokasi_barang": "Ruang Staf"
     }
   ],
   "consumable_logs": [
