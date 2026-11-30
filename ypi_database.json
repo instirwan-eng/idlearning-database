@@ -402,6 +402,17 @@
       "barang_dipakai": 0,
       "batas_menipis": 5,
       "lokasi_barang": "Ruang Staf"
+    },
+    {
+      "id": 31,
+      "nama_barang": "Kain Kasa",
+      "satuan": "Pcs",
+      "kategori": "Obat Obatan",
+      "jumlah_awal": 0,
+      "barang_masuk": 8,
+      "barang_dipakai": 0,
+      "batas_menipis": 5,
+      "lokasi_barang": "Ruang Staf"
     }
   ],
   "consumable_logs": [
