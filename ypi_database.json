@@ -4319,11 +4319,32 @@
       "nilai": 100,
       "durasi_detik": 383,
       "submitted_at": "2026-12-01 07:27:21"
+    },
+    {
+      "id": 2,
+      "exam_id": 6,
+      "student_id": 102,
+      "student_name": "AHMED AL - KHULAIFI ABDURRAHIM",
+      "student_kelas": 2,
+      "pelajaran": "PKn",
+      "exam_judul": "PKn",
+      "benar": 20,
+      "total_soal": 20,
+      "nilai": 100,
+      "durasi_detik": 347,
+      "submitted_at": "2026-12-01 07:56:29"
     }
   ],
   "exam_access": [
     {
       "exam_id": 7,
+      "student_id": 102,
+      "is_locked": 1,
+      "retake_requested": 0,
+      "request_note": ""
+    },
+    {
+      "exam_id": 6,
       "student_id": 102,
       "is_locked": 1,
       "retake_requested": 0,
