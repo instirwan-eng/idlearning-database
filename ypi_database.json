@@ -4305,8 +4305,31 @@
       ]
     }
   ],
-  "attempts": [],
-  "exam_access": [],
+  "attempts": [
+    {
+      "id": 1,
+      "exam_id": 7,
+      "student_id": 102,
+      "student_name": "AHMED AL - KHULAIFI ABDURRAHIM",
+      "student_kelas": 2,
+      "pelajaran": "Bahasa Indonesia",
+      "exam_judul": "BAHASA INDONESIA",
+      "benar": 20,
+      "total_soal": 20,
+      "nilai": 100,
+      "durasi_detik": 383,
+      "submitted_at": "2026-12-01 07:27:21"
+    }
+  ],
+  "exam_access": [
+    {
+      "exam_id": 7,
+      "student_id": 102,
+      "is_locked": 1,
+      "retake_requested": 0,
+      "request_note": ""
+    }
+  ],
   "day_status": {
     "is_active": true,
     "date": "2026-11-30",
