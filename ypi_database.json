@@ -4347,6 +4347,20 @@
       "nilai": 100,
       "durasi_detik": 919,
       "submitted_at": "2026-12-01 08:40:37"
+    },
+    {
+      "id": 4,
+      "exam_id": 1,
+      "student_id": 103,
+      "student_name": "ZAKIR ABDULLAH ALTHAAF",
+      "student_kelas": 4,
+      "pelajaran": "Bahasa Indonesia",
+      "exam_judul": "BAHASA INDONESIA",
+      "benar": 19,
+      "total_soal": 25,
+      "nilai": 76,
+      "durasi_detik": 2325,
+      "submitted_at": "2026-12-07 03:35:47"
     }
   ],
   "exam_access": [
@@ -4367,6 +4381,13 @@
     {
       "exam_id": 5,
       "student_id": 102,
+      "is_locked": 1,
+      "retake_requested": 0,
+      "request_note": ""
+    },
+    {
+      "exam_id": 1,
+      "student_id": 103,
       "is_locked": 1,
       "retake_requested": 0,
       "request_note": ""
