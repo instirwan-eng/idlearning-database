@@ -4366,6 +4366,20 @@
       "nilai": 76,
       "durasi_detik": 2325,
       "submitted_at": "2026-12-07 03:35:47"
+    },
+    {
+      "id": 5,
+      "exam_id": 3,
+      "student_id": 103,
+      "student_name": "ZAKIR ABDULLAH ALTHAAF",
+      "student_kelas": 4,
+      "pelajaran": "Matematika",
+      "exam_judul": "MATEMATIKA",
+      "benar": 18,
+      "total_soal": 25,
+      "nilai": 72,
+      "durasi_detik": 5086,
+      "submitted_at": "2026-12-08 07:42:47"
     }
   ],
   "exam_access": [
@@ -4392,6 +4406,13 @@
     },
     {
       "exam_id": 1,
+      "student_id": 103,
+      "is_locked": 1,
+      "retake_requested": 0,
+      "request_note": ""
+    },
+    {
+      "exam_id": 3,
       "student_id": 103,
       "is_locked": 1,
       "retake_requested": 0,
