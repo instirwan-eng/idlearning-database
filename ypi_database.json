@@ -4394,6 +4394,20 @@
       "nilai": 96,
       "durasi_detik": 994,
       "submitted_at": "2026-12-08 08:00:43"
+    },
+    {
+      "id": 7,
+      "exam_id": 4,
+      "student_id": 103,
+      "student_name": "ZAKIR ABDULLAH ALTHAAF",
+      "student_kelas": 4,
+      "pelajaran": "IPAS",
+      "exam_judul": "IPAS",
+      "benar": 21,
+      "total_soal": 25,
+      "nilai": 84,
+      "durasi_detik": 992,
+      "submitted_at": "2026-12-08 08:17:57"
     }
   ],
   "exam_access": [
@@ -4434,6 +4448,13 @@
     },
     {
       "exam_id": 2,
+      "student_id": 103,
+      "is_locked": 1,
+      "retake_requested": 0,
+      "request_note": ""
+    },
+    {
+      "exam_id": 4,
       "student_id": 103,
       "is_locked": 1,
       "retake_requested": 0,
