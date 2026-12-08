@@ -4380,6 +4380,20 @@
       "nilai": 72,
       "durasi_detik": 5086,
       "submitted_at": "2026-12-08 07:42:47"
+    },
+    {
+      "id": 6,
+      "exam_id": 2,
+      "student_id": 103,
+      "student_name": "ZAKIR ABDULLAH ALTHAAF",
+      "student_kelas": 4,
+      "pelajaran": "PKn",
+      "exam_judul": "PKn",
+      "benar": 24,
+      "total_soal": 25,
+      "nilai": 96,
+      "durasi_detik": 994,
+      "submitted_at": "2026-12-08 08:00:43"
     }
   ],
   "exam_access": [
@@ -4413,6 +4427,13 @@
     },
     {
       "exam_id": 3,
+      "student_id": 103,
+      "is_locked": 1,
+      "retake_requested": 0,
+      "request_note": ""
+    },
+    {
+      "exam_id": 2,
       "student_id": 103,
       "is_locked": 1,
       "retake_requested": 0,
